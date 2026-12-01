@@ -72,6 +72,11 @@ var v1BetaCustomersGovernanceList = cli.Command{
 			QueryPath: "order",
 		},
 		&requestflag.Flag[string]{
+			Name:      "resource-id",
+			Usage:     "The customer's resource (subscription) whose own governance tree to use. Omit to use the customer's tree.",
+			QueryPath: "resourceId",
+		},
+		&requestflag.Flag[string]{
 			Name:      "scope",
 			Usage:     "Filter by configuration scope: `all` (default), `nodeWide` (`[]` only), or `scoped` (non-empty only).",
 			Default:   "all",

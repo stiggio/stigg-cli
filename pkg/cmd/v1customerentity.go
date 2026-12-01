@@ -30,6 +30,11 @@ var v1CustomersEntitiesRetrieve = cli.Command{
 			PathParam: "entityId",
 		},
 		&requestflag.Flag[string]{
+			Name:      "resource-id",
+			Usage:     "The customer's resource (subscription) whose own governance tree to use. Omit to use the customer's tree.",
+			QueryPath: "resourceId",
+		},
+		&requestflag.Flag[string]{
 			Name:       "x-account-id",
 			HeaderPath: "X-ACCOUNT-ID",
 		},
@@ -79,6 +84,11 @@ var v1CustomersEntitiesList = cli.Command{
 			QueryPath: "limit",
 		},
 		&requestflag.Flag[string]{
+			Name:      "resource-id",
+			Usage:     "The customer's resource (subscription) whose own governance tree to use. Omit to use the customer's tree.",
+			QueryPath: "resourceId",
+		},
+		&requestflag.Flag[string]{
 			Name:       "x-account-id",
 			HeaderPath: "X-ACCOUNT-ID",
 		},
@@ -112,6 +122,11 @@ var v1CustomersEntitiesArchive = cli.Command{
 			BodyPath: "ids",
 		},
 		&requestflag.Flag[string]{
+			Name:      "resource-id",
+			Usage:     "The customer's resource (subscription) whose own governance tree to use. Omit to use the customer's tree.",
+			QueryPath: "resourceId",
+		},
+		&requestflag.Flag[string]{
 			Name:       "x-account-id",
 			HeaderPath: "X-ACCOUNT-ID",
 		},
@@ -139,6 +154,11 @@ var v1CustomersEntitiesUpsert = requestflag.WithInnerFlags(cli.Command{
 			Usage:    "List of entities to create or update (1-100 entries)",
 			Required: true,
 			BodyPath: "entities",
+		},
+		&requestflag.Flag[string]{
+			Name:      "resource-id",
+			Usage:     "The customer's resource (subscription) whose own governance tree to use. Omit to use the customer's tree.",
+			QueryPath: "resourceId",
 		},
 		&requestflag.Flag[string]{
 			Name:       "x-account-id",

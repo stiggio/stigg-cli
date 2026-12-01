@@ -24,6 +24,7 @@ func TestV1BetaCustomersAssignmentsList(t *testing.T) {
 			"--entity-id", "entityId",
 			"--feature-id", "featureId",
 			"--limit", "1",
+			"--resource-id", "resourceId",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -40,6 +41,7 @@ func TestV1BetaCustomersAssignmentsUpsert(t *testing.T) {
 			"--id", "id",
 			"--assignment", "{entityId: workspace-001, cadence: P1M, currencyId: currencyId, featureId: compute-minutes, parentId: parentId, scopeEntityIds: [NxI], usageLimit: 1000}",
 			"--assignment", "{entityId: workspace-002, cadence: P1M, currencyId: cred-type-tokens, featureId: featureId, parentId: workspace-001, scopeEntityIds: [user-1], usageLimit: 2000}",
+			"--resource-id", "resourceId",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -69,6 +71,7 @@ func TestV1BetaCustomersAssignmentsUpsert(t *testing.T) {
 			"--assignment.parent-id", "workspace-001",
 			"--assignment.scope-entity-ids", "[user-1]",
 			"--assignment.usage-limit", "2000",
+			"--resource-id", "resourceId",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -99,6 +102,7 @@ func TestV1BetaCustomersAssignmentsUpsert(t *testing.T) {
 			"--api-key", "string",
 			"v1-beta:customers:assignments", "upsert",
 			"--id", "id",
+			"--resource-id", "resourceId",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)

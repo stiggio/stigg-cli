@@ -18,6 +18,7 @@ func TestV1CustomersEntitiesRetrieve(t *testing.T) {
 			"v1:customers:entities", "retrieve",
 			"--id", "id",
 			"--entity-id", "x",
+			"--resource-id", "resourceId",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -38,6 +39,7 @@ func TestV1CustomersEntitiesList(t *testing.T) {
 			"--entity-type-id", "entityTypeId",
 			"--include-archived", "true",
 			"--limit", "1",
+			"--resource-id", "resourceId",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -54,6 +56,7 @@ func TestV1CustomersEntitiesArchive(t *testing.T) {
 			"--id", "id",
 			"--id", "user-7f3a0c1d",
 			"--id", "user-c4d1b2e9",
+			"--resource-id", "resourceId",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -70,6 +73,7 @@ func TestV1CustomersEntitiesArchive(t *testing.T) {
 			"--api-key", "string",
 			"v1:customers:entities", "archive",
 			"--id", "id",
+			"--resource-id", "resourceId",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -86,6 +90,7 @@ func TestV1CustomersEntitiesUpsert(t *testing.T) {
 			"--id", "id",
 			"--entity", "{id: user-7f3a0c1d, displayName: Jane Doe, entityTypeId: user, metadata: {email: jane@acme.com, role: admin}}",
 			"--entity", "{id: user-c4d1b2e9, displayName: John Roe, entityTypeId: user, metadata: {email: john@acme.com}}",
+			"--resource-id", "resourceId",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -109,6 +114,7 @@ func TestV1CustomersEntitiesUpsert(t *testing.T) {
 			"--entity.display-name", "John Roe",
 			"--entity.entity-type-id", "user",
 			"--entity.metadata", "{email: john@acme.com}",
+			"--resource-id", "resourceId",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -134,6 +140,7 @@ func TestV1CustomersEntitiesUpsert(t *testing.T) {
 			"--api-key", "string",
 			"v1:customers:entities", "upsert",
 			"--id", "id",
+			"--resource-id", "resourceId",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)

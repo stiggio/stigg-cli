@@ -56,6 +56,11 @@ var v1CustomersEntitiesEntitlementsList = cli.Command{
 			QueryPath: "limit",
 		},
 		&requestflag.Flag[string]{
+			Name:      "resource-id",
+			Usage:     "The customer's resource (subscription) whose own governance tree to use. Omit to use the customer's tree.",
+			QueryPath: "resourceId",
+		},
+		&requestflag.Flag[string]{
 			Name:       "x-account-id",
 			HeaderPath: "X-ACCOUNT-ID",
 		},
@@ -87,6 +92,11 @@ var v1CustomersEntitiesEntitlementsUpsert = requestflag.WithInnerFlags(cli.Comma
 			Usage:    "Entity entitlements to upsert (1–100 per request)",
 			Required: true,
 			BodyPath: "entityEntitlements",
+		},
+		&requestflag.Flag[string]{
+			Name:      "resource-id",
+			Usage:     "The customer's resource (subscription) whose own governance tree to use. Omit to use the customer's tree.",
+			QueryPath: "resourceId",
 		},
 		&requestflag.Flag[string]{
 			Name:       "x-account-id",

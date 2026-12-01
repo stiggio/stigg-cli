@@ -24,6 +24,7 @@ func TestV1CustomersEntitiesEntitlementsList(t *testing.T) {
 			"--entity-id", "entityId",
 			"--feature-id", "featureId",
 			"--limit", "1",
+			"--resource-id", "resourceId",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -40,6 +41,7 @@ func TestV1CustomersEntitiesEntitlementsUpsert(t *testing.T) {
 			"--id", "id",
 			"--entity-entitlement", "{entityId: workspace-001, cadence: P1M, currencyId: currencyId, featureId: compute-minutes, hasSoftLimit: true, parentId: parentId, scopeEntityIds: [NxI], usageLimit: 1000}",
 			"--entity-entitlement", "{entityId: workspace-002, cadence: P1M, currencyId: cred-type-tokens, featureId: featureId, hasSoftLimit: true, parentId: workspace-001, scopeEntityIds: [user-1], usageLimit: 2000}",
+			"--resource-id", "resourceId",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -71,6 +73,7 @@ func TestV1CustomersEntitiesEntitlementsUpsert(t *testing.T) {
 			"--entity-entitlement.parent-id", "workspace-001",
 			"--entity-entitlement.scope-entity-ids", "[user-1]",
 			"--entity-entitlement.usage-limit", "2000",
+			"--resource-id", "resourceId",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -103,6 +106,7 @@ func TestV1CustomersEntitiesEntitlementsUpsert(t *testing.T) {
 			"--api-key", "string",
 			"v1:customers:entities:entitlements", "upsert",
 			"--id", "id",
+			"--resource-id", "resourceId",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)

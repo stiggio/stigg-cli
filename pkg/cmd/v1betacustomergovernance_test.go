@@ -26,6 +26,7 @@ func TestV1BetaCustomersGovernanceList(t *testing.T) {
 			"--limit", "1",
 			"--min-utilization", "0",
 			"--order", "asc",
+			"--resource-id", "resourceId",
 			"--scope", "all",
 			"--sort-by", "utilization",
 			"--x-account-id", "X-ACCOUNT-ID",
