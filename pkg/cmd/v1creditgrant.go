@@ -100,6 +100,10 @@ var v1CreditsGrantsCreate = requestflag.WithInnerFlags(cli.Command{
 			BodyPath: "resourceId",
 		},
 		&requestflag.Flag[string]{
+			Name:       "idempotency-key",
+			HeaderPath: "Idempotency-Key",
+		},
+		&requestflag.Flag[string]{
 			Name:       "x-account-id",
 			HeaderPath: "X-ACCOUNT-ID",
 		},
@@ -233,6 +237,10 @@ var v1CreditsGrantsVoid = cli.Command{
 			Name:      "id",
 			Required:  true,
 			PathParam: "id",
+		},
+		&requestflag.Flag[string]{
+			Name:       "idempotency-key",
+			HeaderPath: "Idempotency-Key",
 		},
 		&requestflag.Flag[string]{
 			Name:       "x-account-id",
