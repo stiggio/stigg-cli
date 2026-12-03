@@ -37,12 +37,6 @@ var v1CreditsConsumptionConsume = cli.Command{
 			Required: true,
 			BodyPath: "customerId",
 		},
-		&requestflag.Flag[string]{
-			Name:     "idempotency-key",
-			Usage:    "A unique key used to deduplicate the consumption (required)",
-			Required: true,
-			BodyPath: "idempotencyKey",
-		},
 		&requestflag.Flag[any]{
 			Name:     "created-at",
 			Usage:    "Optional timestamp the consumption is attributed to",
@@ -54,9 +48,18 @@ var v1CreditsConsumptionConsume = cli.Command{
 			BodyPath: "dimensions",
 		},
 		&requestflag.Flag[string]{
+			Name:     "idempotency-key",
+			Usage:    "Deprecated: send the Idempotency-Key header instead. A unique key used to deduplicate the consumption. A request must send this key or the header.",
+			BodyPath: "idempotencyKey",
+		},
+		&requestflag.Flag[string]{
 			Name:     "resource-id",
 			Usage:    "Optional resource the consumption is attributed to",
 			BodyPath: "resourceId",
+		},
+		&requestflag.Flag[string]{
+			Name:       "idempotency-key",
+			HeaderPath: "Idempotency-Key",
 		},
 		&requestflag.Flag[string]{
 			Name:       "x-account-id",

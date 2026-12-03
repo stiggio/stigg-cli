@@ -19,10 +19,11 @@ func TestV1CreditsConsumptionConsume(t *testing.T) {
 			"--amount", "1",
 			"--currency-id", "currencyId",
 			"--customer-id", "customerId",
-			"--idempotency-key", "x",
 			"--created-at", "'2019-12-27T18:11:19.117Z'",
 			"--dimensions", "{foo: string}",
+			"--idempotency-key", "x",
 			"--resource-id", "resourceId",
+			"--idempotency-key", "Idempotency-Key",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -34,15 +35,16 @@ func TestV1CreditsConsumptionConsume(t *testing.T) {
 			"amount: 1\n" +
 			"currencyId: currencyId\n" +
 			"customerId: customerId\n" +
-			"idempotencyKey: x\n" +
 			"createdAt: '2019-12-27T18:11:19.117Z'\n" +
 			"dimensions:\n" +
 			"  foo: string\n" +
+			"idempotencyKey: x\n" +
 			"resourceId: resourceId\n")
 		mocktest.TestRunMockTestWithPipeAndFlags(
 			t, pipeData,
 			"--api-key", "string",
 			"v1:credits:consumption", "consume",
+			"--idempotency-key", "Idempotency-Key",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
