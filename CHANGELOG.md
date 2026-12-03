@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.8.13](https://github.com/stiggio/stigg-cli/compare/v0.8.12...v0.8.13) (2026-12-03)
+
+
+### Bug Fixes
+
+* sync OpenAPI spec from stigg-api ([eb10a88](https://github.com/stiggio/stigg-cli/commit/eb10a882d01d2a23e7fa6ba9838ea417444f5f1d))
+* sync OpenAPI spec from stigg-api ([eccb61f](https://github.com/stiggio/stigg-cli/commit/eccb61fc14cf6b25c2ee5082c58afad295c39cd2))
+
 ## [0.8.12](https://github.com/stiggio/stigg-cli/compare/v0.8.11...v0.8.12) (2026-11-25)
 
 
