@@ -23,7 +23,6 @@ func TestV1CreditsConsumptionConsume(t *testing.T) {
 			"--dimensions", "{foo: string}",
 			"--idempotency-key", "x",
 			"--resource-id", "resourceId",
-			"--idempotency-key", "Idempotency-Key",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -44,7 +43,6 @@ func TestV1CreditsConsumptionConsume(t *testing.T) {
 			t, pipeData,
 			"--api-key", "string",
 			"v1:credits:consumption", "consume",
-			"--idempotency-key", "Idempotency-Key",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)

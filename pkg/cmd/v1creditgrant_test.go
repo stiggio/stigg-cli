@@ -31,7 +31,6 @@ func TestV1CreditsGrantsCreate(t *testing.T) {
 			"--payment-collection-method", "CHARGE",
 			"--priority", "0",
 			"--resource-id", "resourceId",
-			"--idempotency-key", "Idempotency-Key",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -64,7 +63,6 @@ func TestV1CreditsGrantsCreate(t *testing.T) {
 			"--payment-collection-method", "CHARGE",
 			"--priority", "0",
 			"--resource-id", "resourceId",
-			"--idempotency-key", "Idempotency-Key",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -104,7 +102,6 @@ func TestV1CreditsGrantsCreate(t *testing.T) {
 			t, pipeData,
 			"--api-key", "string",
 			"v1:credits:grants", "create",
-			"--idempotency-key", "Idempotency-Key",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)
@@ -165,7 +162,6 @@ func TestV1CreditsGrantsVoid(t *testing.T) {
 			"--api-key", "string",
 			"v1:credits:grants", "void",
 			"--id", "x",
-			"--idempotency-key", "Idempotency-Key",
 			"--x-account-id", "X-ACCOUNT-ID",
 			"--x-environment-id", "X-ENVIRONMENT-ID",
 		)

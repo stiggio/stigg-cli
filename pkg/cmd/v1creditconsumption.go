@@ -58,10 +58,6 @@ var v1CreditsConsumptionConsume = cli.Command{
 			BodyPath: "resourceId",
 		},
 		&requestflag.Flag[string]{
-			Name:       "idempotency-key",
-			HeaderPath: "Idempotency-Key",
-		},
-		&requestflag.Flag[string]{
 			Name:       "x-account-id",
 			HeaderPath: "X-ACCOUNT-ID",
 		},
