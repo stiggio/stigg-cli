@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.9.0](https://github.com/stiggio/stigg-cli/compare/v0.8.13...v0.9.0) (2026-12-08)
+
+
+### Features
+
+* send an Idempotency-Key header on writes ([845df9c](https://github.com/stiggio/stigg-cli/commit/845df9c4ab3c447417fce38975f047dbda2271e8))
+
+
+### Bug Fixes
+
+* sync OpenAPI spec from stigg-api ([4115874](https://github.com/stiggio/stigg-cli/commit/411587402a406d04dd43ff6d0a5526961dd486bf))
+* sync OpenAPI spec from stigg-api ([1be4c6f](https://github.com/stiggio/stigg-cli/commit/1be4c6fcf0c43523fcb68acc7ec153cbb38213ad))
+
 ## [0.8.13](https://github.com/stiggio/stigg-cli/compare/v0.8.12...v0.8.13) (2026-12-03)
 
 
