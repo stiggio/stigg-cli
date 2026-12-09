@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.1](https://github.com/stiggio/stigg-cli/compare/v0.9.0...v0.9.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* sync OpenAPI spec from stigg-api ([75b9a9f](https://github.com/stiggio/stigg-cli/commit/75b9a9f04219f4c5f22291341d87e4c50ea00a7b))
+
 ## [0.9.0](https://github.com/stiggio/stigg-cli/compare/v0.8.13...v0.9.0) (2026-12-08)
 
 
